@@ -1,0 +1,26 @@
+{
+  "name": "antigravity-skin-studio",
+  "version": "1.0.0",
+  "description": "Unofficial community full-bleed wallpaper skin studio, frosted-glass theme engine, and 3D spherical 4-state status orbs for Antigravity.",
+  "main": "bin/cli.js",
+  "bin": {
+    "antigravity-skin-studio": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js --port 58321",
+    "check": "node -c bin/cli.js && node -c src/skin-studio.js"
+  },
+  "keywords": [
+    "antigravity",
+    "theme",
+    "wallpaper",
+    "glassmorphism",
+    "ui-customization",
+    "status-orb"
+  ],
+  "author": "Forrest Cheng",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
